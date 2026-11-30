@@ -11,8 +11,9 @@ for (let marketGroup of [...marketGroups]) {
  
 // удаление статы
 let lineMarkets = document.querySelectorAll('app-line-main-dops-container > div > button')
-let mainMarkets = document.getElementsByClassName('dops-item-row__block-right')
-let allMarkets = [...lineMarkets, ...mainMarkets]
+let mainMarketsPrematch = document.getElementsByClassName('dops-item-row__block-right')
+let mainMarkets = document.getElementsByClassName('lob__odd')
+let allMarkets = [...lineMarkets, ...mainMarkets, ...mainMarketsPrematch]
 let counterDisabledMarkets = 0;
 for (market of allMarkets) {
     if (market.disabled) counterDisabledMarkets++;
